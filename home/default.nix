@@ -6,7 +6,7 @@
         imports = [
           ./git.nix
           ./eza.nix
-          ./alacritty.nix
+          ./kitty.nix
           ./zsh.nix
           ./direnv.nix
           ./jj.nix
@@ -32,11 +32,10 @@
           ./hyprland.nix
         ];
       };
-      common-darwin = { pkgs, ... }: {
+      common-darwin = {
         imports = [
           self.homeModules.common
         ];
-        programs.alacritty.settings.env.TERMINFO = "${pkgs.alacritty.terminfo}/share/terminfo";
         home.sessionPath = [
           "/etc/profiles/per-user/$USER/bin"
           "/nix/var/nix/profiles/system/sw/bin"

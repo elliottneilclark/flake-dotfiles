@@ -92,7 +92,7 @@ in
       ];
     };
     extraConfig = ''
-      hl.bind("SUPER + Return", hl.dsp.exec_cmd("${pkgs.uwsm}/bin/uwsm app -- ${pkgs.alacritty}/bin/alacritty"), { description = "Open terminal" })
+      hl.bind("SUPER + Return", hl.dsp.exec_cmd("${pkgs.uwsm}/bin/uwsm app -- ${pkgs.kitty}/bin/kitty"), { description = "Open terminal" })
       hl.bind("SUPER + SHIFT + Return", hl.dsp.exec_cmd("${pkgs.uwsm}/bin/uwsm app -- ${pkgs.firefox}/bin/firefox"), { description = "Open browser" })
       hl.bind("SUPER + Space", hl.dsp.exec_cmd("${pkgs.fuzzel}/bin/fuzzel"), { description = "Launch application" })
       hl.bind("SUPER + E", hl.dsp.exec_cmd("${pkgs.uwsm}/bin/uwsm app -- ${osConfig.programs.thunar.finalPackage}/bin/thunar"), { description = "Open file manager" })
@@ -137,7 +137,7 @@ in
       main = {
         font = "FiraCode Nerd Font:size=20";
         icon-theme = config.gtk.iconTheme.name;
-        terminal = "${pkgs.alacritty}/bin/alacritty";
+        terminal = "${pkgs.kitty}/bin/kitty";
         launch-prefix = "${pkgs.uwsm}/bin/uwsm app --";
         layer = "overlay";
       };

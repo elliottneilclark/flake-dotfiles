@@ -13,7 +13,7 @@
           ./homebrew.nix
         ];
         fonts.packages = [ pkgs.nerd-fonts.fira-code ];
-        environment.systemPackages = [ pkgs.alacritty ];
+        environment.systemPackages = [ pkgs.kitty ];
 
 
         programs.zsh.enable = true;
