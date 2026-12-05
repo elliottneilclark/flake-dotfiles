@@ -8,6 +8,7 @@
       enable = true;
       themeFile = "Nord";
       settings = {
+        remember_window_size = false;
         # Tab bar: always shown, at the top, powerline style
         tab_bar_min_tabs = 1;
         tab_bar_edge = "top";
