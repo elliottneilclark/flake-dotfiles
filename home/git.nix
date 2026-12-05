@@ -16,6 +16,7 @@
       settings.user = {
         name = "Elliott Clark";
         email = "elliott.neil.clark@gmail.com";
+        signingkey = "~/.ssh/id_ed25519.pub";
       };
       settings.alias = {
         a = "add";
@@ -61,6 +62,8 @@
         core.editor = "nvim";
         apply.whitespace = "fix";
         color.ui = "auto";
+        gpg.format = "ssh";
+        commit.gpgsign = true;
         color.branch = {
           current = "yellow reverse";
           local = "yellow";
